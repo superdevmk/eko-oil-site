@@ -35,14 +35,24 @@
     { title: 'За нас', url: 'za-nas.html', keywords: 'профил мисија еко оил' },
     { title: 'Контакт', url: 'kontakt.html', keywords: `адреса email телефон ${SITE.email}` },
     { title: 'Зачленување', url: 'zachlenuvanje.html', keywords: 'регистрација членство производител' },
-    { title: 'Документи', url: 'dokumenti.html', keywords: 'pdf постапка ценовник закон дозвола масло' },
+    { title: 'Документи', url: 'dokumenti.html', keywords: 'pdf постапка услови избор ценовник закон дозвола масло' },
     { title: 'Партнери', url: 'partneri.html', keywords: 'производители договорени' },
     { title: 'Ценовник 2026', url: SITE.priceList, keywords: 'ценовник 2026 цена колектив' },
+    {
+      title: 'Постапка, услови и начин за избор EKOOIL',
+      url: 'assets/docs/POSTAPKA-USLOVI-NACIN-IZBOR-EKOOIL.pdf',
+      keywords: 'постапка услови начин избор ekooil',
+    },
   ];
 
   const PARTNERS = [];
 
   const DOCUMENTS = [
+    {
+      file: 'assets/docs/POSTAPKA-USLOVI-NACIN-IZBOR-EKOOIL.pdf',
+      title: 'Постапка, услови и начин за избор EKOOIL',
+      type: 'PDF',
+    },
     {
       file: 'assets/docs/POSTAPKA-EKOOIL-2025.pdf',
       title:
