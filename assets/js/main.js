@@ -39,9 +39,9 @@
     { title: 'Партнери', url: 'partneri.html', keywords: 'производители договорени' },
     { title: 'Ценовник 2026', url: SITE.priceList, keywords: 'ценовник 2026 цена колектив' },
     {
-      title: 'Постапка, услови и начин за избор EKOOIL',
+      title: 'Постапка, услови и начин за избор EKOOIL – 2026 година',
       url: 'assets/docs/POSTAPKA-USLOVI-NACIN-IZBOR-EKOOIL.pdf',
-      keywords: 'постапка услови начин избор ekooil',
+      keywords: 'постапка услови начин избор ekooil 2026',
     },
   ];
 
@@ -50,7 +50,7 @@
   const DOCUMENTS = [
     {
       file: 'assets/docs/POSTAPKA-USLOVI-NACIN-IZBOR-EKOOIL.pdf',
-      title: 'Постапка, услови и начин за избор EKOOIL',
+      title: 'Постапка, услови и начин за избор EKOOIL – 2026 година',
       type: 'PDF',
     },
     {
