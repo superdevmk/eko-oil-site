@@ -19,6 +19,8 @@
     tagline: 'Систем за управување со отпадни масла',
     intro:
       'ЕКО ОИЛ е систем за собирање, третман и правилно управување со отпадни масла согласно законските прописи за управување со дополнителни текови на отпад во Република Северна Македонија.',
+    webDrive:
+      'https://drive.google.com/drive/folders/1aJubG0GabGlcWPuEcpUe_EsLtL7kLI0H?usp=sharing',
   };
 
   const NAV_ITEMS = [
@@ -27,6 +29,7 @@
     { href: 'kontakt.html', label: 'Контакт', id: 'contact' },
     { href: 'zachlenuvanje.html', label: 'Зачленување', id: 'membership' },
     { href: 'dokumenti.html', label: 'Документи', id: 'documents' },
+    { href: SITE.webDrive, label: 'WEB ПРИСТАП', id: 'web-access', external: true },
     { href: 'partneri.html', label: 'Партнери', id: 'partners' },
   ];
 
@@ -36,6 +39,7 @@
     { title: 'Контакт', url: 'kontakt.html', keywords: `адреса email телефон ${SITE.email}` },
     { title: 'Зачленување', url: 'zachlenuvanje.html', keywords: 'регистрација членство производител' },
     { title: 'Документи', url: 'dokumenti.html', keywords: 'pdf постапка услови избор ценовник закон дозвола масло' },
+    { title: 'WEB ПРИСТАП', url: SITE.webDrive, keywords: 'drive google web пристап документи' },
     { title: 'Партнери', url: 'partneri.html', keywords: 'производители договорени' },
     { title: 'Ценовник 2026', url: SITE.priceList, keywords: 'ценовник 2026 цена колектив' },
     {
@@ -100,9 +104,13 @@
 
   const currentPage = document.body.dataset.page || '';
 
+  function navLinkExtras(item) {
+    return item.external ? ' target="_blank" rel="noopener noreferrer"' : '';
+  }
+
   function buildNavLink(item) {
     const active = currentPage === item.id ? ' active' : '';
-    return `<a href="${item.href}" class="nav-link${active}">${item.label}</a>`;
+    return `<a href="${item.href}" class="nav-link${active}"${navLinkExtras(item)}>${item.label}</a>`;
   }
 
   function buildLogo(className) {
@@ -161,7 +169,7 @@
       <div class="footer-accent" aria-hidden="true"></div>
       <div class="footer-inner">
         <nav class="footer-links" aria-label="Подножје навигација">
-          ${NAV_ITEMS.map((item) => `<a href="${item.href}">${item.label}</a>`).join('')}
+          ${NAV_ITEMS.map((item) => `<a href="${item.href}"${navLinkExtras(item)}>${item.label}</a>`).join('')}
         </nav>
         <span class="footer-copy">Copyright © ${new Date().getFullYear()}. ${SITE.name}.</span>
       </div>
@@ -180,7 +188,7 @@
     if (!sidebar) return;
     sidebar.innerHTML = NAV_ITEMS.map((item) => {
       const active = currentPage === item.id ? ' active' : '';
-      return `<a href="${item.href}" class="${active.trim()}">${item.label}</a>`;
+      return `<a href="${item.href}" class="${active.trim()}"${navLinkExtras(item)}>${item.label}</a>`;
     }).join('');
   }
 
